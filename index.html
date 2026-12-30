@@ -59,7 +59,7 @@
       box-shadow: 0 0 60px rgba(0, 0, 0, 0.5);
     }
 
-    @media (min-width: 520px) {
+    @media (min-width: 520px) and (max-width: 899px) {
       .panel {
         min-height: auto;
         margin: 40px auto;
@@ -96,7 +96,7 @@
     .hero {
       position: relative;
       width: 100%;
-      height: 420px;
+      aspect-ratio: 346 / 420;
       overflow: hidden;
       -webkit-mask-image: linear-gradient(to bottom, #000 82%, transparent 100%);
               mask-image: linear-gradient(to bottom, #000 82%, transparent 100%);
@@ -104,11 +104,11 @@
 
     .hero img {
       position: absolute;
-      width: 470px;
-      left: 50%;
-      top: 0;
-      transform: translateX(-50%);
-      filter: drop-shadow(0 0 14px var(--glow)) drop-shadow(0 0 2px var(--glow));
+      /* Zoomed in to keep the grey blocks in photo.png out of view */
+      width: 165%;
+      max-width: none;
+      left: -16.5%;
+      top: -21%;
     }
 
     h1 {
@@ -209,7 +209,7 @@
     .reach small { font-size: 0.8rem; line-height: 1.4; display: block; color: var(--muted); }
     .link.main { background: var(--text); color: #2b2b29; font-weight: 700; }
     .link.main:hover { background: #fff; }
-    a:focus-visible, button:focus-visible { outline: 3px solid #8e98ff; outline-offset: 3px; }
+    a:focus-visible, button:focus-visible { outline: 2px solid rgba(255,255,255,0.75); outline-offset: 3px; }
 
     .toast {
       position: fixed;
@@ -229,12 +229,77 @@
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
     footer { margin-top: 28px; font-size: 0.78rem; color: var(--muted); opacity: 0.6; }
+
+    /* ================= LAPTOP AND DESKTOP ================= */
+    @media (min-width: 900px) {
+      .backdrop { filter: blur(40px) brightness(0.32) saturate(0.6); }
+      .panel {
+        display: grid;
+        grid-template-columns: 340px minmax(0, 1fr);
+        column-gap: clamp(48px, 6vw, 88px);
+        align-items: start;
+        max-width: 1180px;
+        min-height: 0;
+        margin: 0 auto;
+        padding: 0 40px;
+        background: none;
+        box-shadow: none;
+        text-align: left;
+      }
+      /* Left side stays in view while the work scrolls */
+      .side { position: sticky; top: 0; max-height: 100vh; overflow-y: auto; scrollbar-width: none; padding: 40px 4px 32px; }
+      .side::-webkit-scrollbar { display: none; }
+      .topbar { position: absolute; top: 54px; left: 18px; right: 18px; z-index: 3; margin: 0; }
+      .round-btn { background: rgba(35, 35, 33, 0.7); }
+      .hero { aspect-ratio: 332 / 340; border-radius: 26px; -webkit-mask-image: none; mask-image: none; }
+      .hero img { top: -40%; }
+      h1 { margin: 22px 0 12px; font-size: 2.2rem; }
+      .bars { display: none; }
+      .bio { max-width: none; margin: 0 0 18px; font-size: 1rem; line-height: 1.5; }
+      .socials { justify-content: flex-start; gap: 18px; margin-bottom: 22px; }
+      .links { gap: 10px; }
+      .link { min-height: 50px; }
+      .content { padding: 40px 0 24px; }
+      .content .work:first-child { margin-top: 0; }
+      .work { margin-top: 56px; }
+      .work > h2 { font-size: 2rem; margin-bottom: 8px; }
+      .work > p { font-size: 1.05rem; max-width: 60ch; margin-bottom: 22px; }
+      .reach { padding: 26px 28px; margin-bottom: 16px; }
+      .reach h3 { font-size: 1.1rem; margin-bottom: 16px; }
+      .row { grid-template-columns: minmax(0, 250px) minmax(0, 1fr) 52px; align-items: center; gap: 0 18px; font-size: 0.98rem; margin-bottom: 14px; }
+      .row span { order: 1; }
+      .row i { order: 2; grid-column: auto; height: 14px; }
+      .row b { order: 3; text-align: right; }
+      .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+      .cards .card { display: flex; flex-direction: column; margin: 0; }
+      .cards .go { margin-top: auto; padding-top: 14px; }
+      .poster { display: flex; align-items: flex-end; margin: 0; border-radius: 22px 0 0 22px; padding: 28px; font-size: 2.3rem; }
+      .card:has(.poster) { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); padding: 0; margin: 0; }
+      .cbody { padding: 28px; }
+      .cbody p { font-size: 1rem; }
+      .story { margin-top: 56px; padding: 30px 32px; }
+      .story h2 { font-size: 1.4rem; }
+      .story p { font-size: 1rem; max-width: 65ch; }
+      footer { grid-column: 2; margin: 0 0 32px; }
+    }
+    @media (min-width: 900px) and (max-width: 1099px) {
+      .panel { grid-template-columns: 290px minmax(0, 1fr); column-gap: 40px; padding: 0 28px; }
+      .cards { grid-template-columns: 1fr; }
+    }
+    /* Shorter laptop screens: smaller photo so the buttons still fit */
+    @media (min-width: 900px) and (max-height: 780px) {
+      .side, .content { padding-top: 28px; }
+      .topbar { top: 42px; }
+      .hero { aspect-ratio: 332 / 250; }
+      .hero img { top: -52%; }
+    }
   </style>
 </head>
 <body>
   <div class="backdrop" aria-hidden="true"></div>
 
   <main class="panel">
+    <div class="side">
 
     <div class="topbar">
       <a class="round-btn" id="translateBtn" aria-label="Translate this page" href="#" target="_blank" rel="noopener">
@@ -284,6 +349,8 @@
       <a class="link" href="https://www.linkedin.com/in/harshwardhan-satish-kulkarni-19126a224/" target="_blank" rel="noopener">Message me on LinkedIn</a>
     </section>
 
+    </div>
+    <div class="content">
     <!-- LAUNCH BREAKDOWNS: update the count here -->
     <section class="work">
       <h2>Breaking down 50 AI launches</h2>
@@ -297,6 +364,7 @@
         <div class="row"><span>Unity 7: short motion graphic</span><b>5x</b><i style="--w:1%"></i></div>
         <small>Views divided by the account's followers when I looked.</small>
       </div>
+      <div class="cards">
       <a class="card" href="https://x.com/byhrshwrdhn/status/2131757037981934006" target="_blank" rel="noopener">
         <h3>A demo or a skit?</h3>
         <p>Visko just showed the product working and beat a skit about CodeRabbit's investor. Lemma's skit worked because it was about the customer's problem.</p>
@@ -312,6 +380,7 @@
         <p>C5R got 243 replies and answered none of them. That was free reach left behind.</p>
         <span class="go">Read it on X</span>
       </a>
+      </div>
     </section>
 
     <!-- CAROUSEL -->
@@ -319,6 +388,7 @@
       <h2>The carousel that travelled</h2>
       <a class="card" href="https://www.instagram.com/byhrshwrdhn/p/DewFv3WE8xx/" target="_blank" rel="noopener">
         <div class="poster">11 people I'm copying, respectfully.</div>
+        <div class="cbody">
         <p>I made a carousel about 11 creators I learn from. Nine of them commented, messaged me or reposted it.</p>
         <ul class="nums">
           <li><b>22K</b>views</li>
@@ -326,6 +396,7 @@
           <li><b>254</b>new followers</li>
         </ul>
         <span class="go">See it on Instagram</span>
+        </div>
       </a>
     </section>
 
@@ -338,6 +409,7 @@
       <p>Now I'm back, making things on Instagram and X. I'm looking for growth or creator marketing work with AI companies.</p>
     </section>
 
+    </div>
     <footer>© Harshwardhan Kulkarni</footer>
   </main>
 
