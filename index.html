@@ -4,10 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Harshwardhan Kulkarni</title>
-  <meta name="description" content="Harshwardhan Kulkarni — links, story and socials.">
+  <meta name="description" content="I break down AI launches to see what earns reach and what doesn't. Robotics engineer turned growth.">
+  <meta property="og:title" content="Harshwardhan Kulkarni">
+  <meta property="og:description" content="I break down AI launches to see what earns reach and what doesn't. Robotics engineer turned growth.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://harshwardhan-kulkarni.github.io/">
+  <meta property="og:image" content="https://harshwardhan-kulkarni.github.io/photo.png">
+  <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     /* ================= EDIT HERE ================= */
     :root {
@@ -182,6 +188,29 @@
     .story p { margin: 0 0 12px; font-size: 0.92rem; line-height: 1.6; color: var(--muted); }
     .story p:last-child { margin-bottom: 0; }
 
+    /* Work section */
+    .work { margin-top: 34px; text-align: left; }
+    .work > h2 { margin: 0 0 6px; font-size: 1.3rem; line-height: 1.2; }
+    .work > p { margin: 0 0 16px; font-size: 0.92rem; line-height: 1.55; color: var(--muted); }
+    .card { display: block; background: var(--pill); border-radius: 22px; padding: 18px 20px; margin-bottom: 12px; color: var(--text); text-decoration: none; transition: background 0.2s ease; }
+    a.card:hover { background: var(--pill-hover); }
+    .card h3 { margin: 0 0 6px; font-size: 1rem; line-height: 1.3; }
+    .card p { margin: 0; font-size: 0.9rem; line-height: 1.5; color: var(--muted); }
+    .card .go { display: block; margin-top: 10px; font-size: 0.88rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+    .poster { background: #a5162d; border-radius: 22px 22px 0 0; padding: 26px 20px 22px; margin: -18px -20px 16px; font: 400 2rem/1.12 Anton, Impact, sans-serif; text-transform: uppercase; color: #fff; }
+    .nums { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 14px 0 0; padding: 0; list-style: none; }
+    .nums b { display: block; font-size: 1.35rem; line-height: 1.2; }
+    .nums li { font-size: 0.8rem; line-height: 1.35; color: var(--muted); }
+    .nums b { color: var(--text); }
+    .reach { margin: 0 0 12px; background: var(--pill); border-radius: 22px; padding: 18px 20px; }
+    .reach h3 { margin: 0 0 12px; font-size: 1rem; }
+    .row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; font-size: 0.88rem; margin-bottom: 11px; }
+    .row i { grid-column: 1 / -1; height: 8px; border-radius: 8px; background: #8e98ff; width: var(--w); }
+    .reach small { font-size: 0.8rem; line-height: 1.4; display: block; color: var(--muted); }
+    .link.main { background: var(--text); color: #2b2b29; font-weight: 700; }
+    .link.main:hover { background: #fff; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #8e98ff; outline-offset: 3px; }
+
     .toast {
       position: fixed;
       left: 50%;
@@ -226,7 +255,7 @@
     <div class="bars" aria-hidden="true"><span></span><span></span></div>
 
     <!-- EDIT YOUR BIO HERE -->
-    <p class="bio">economy so cooked, might as well follow my dreams — 23, ex robotics eng | experimenting</p>
+    <p class="bio">I break down AI launches to see what earns reach and what doesn't. Robotics engineer turned growth.</p>
 
     <nav class="socials" aria-label="Social profiles">
       <a href="https://www.instagram.com/byhrshwrdhn/" target="_blank" rel="noopener" aria-label="Instagram">
@@ -251,22 +280,62 @@
 
     <!-- LINKS -->
     <section class="links" aria-label="Links">
-      <a class="link" href="https://www.instagram.com/byhrshwrdhn/" target="_blank" rel="noopener">Instagram<span class="dots">•••</span></a>
-      <a class="link" href="https://x.com/byhrshwrdhn" target="_blank" rel="noopener">X<span class="dots">•••</span></a>
-      <a class="link" href="https://www.linkedin.com/in/harshwardhan-satish-kulkarni-19126a224/" target="_blank" rel="noopener">LinkedIn<span class="dots">•••</span></a>
-      <a class="link" href="https://github.com/Harshwardhan-kulkarni" target="_blank" rel="noopener">GitHub<span class="dots">•••</span></a>
-      <a class="link" href="https://vsco.co/hrshwrdhnx/gallery" target="_blank" rel="noopener">VSCO<span class="dots">•••</span></a>
-      <a class="link" href="https://in.pinterest.com/hrshwrdhn_/" target="_blank" rel="noopener">Pinterest<span class="dots">•••</span></a>
+      <a class="link main" href="https://x.com/byhrshwrdhn/status/2131757037981934006" target="_blank" rel="noopener">Read a launch breakdown</a>
+      <a class="link" href="https://www.linkedin.com/in/harshwardhan-satish-kulkarni-19126a224/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+    </section>
+
+    <!-- LAUNCH BREAKDOWNS: update the count here -->
+    <section class="work">
+      <h2>Breaking down 50 AI launches</h2>
+      <p>18 done so far. I look at how each one opens, how far it travels and whether people save it.</p>
+      <div class="reach">
+        <h3>What got reach</h3>
+        <div class="row"><span>Miso: texting it to book a trip</span><b>772x</b><i style="--w:100%"></i></div>
+        <div class="row"><span>Lemma: skit about the customer's problem</span><b>652x</b><i style="--w:84%"></i></div>
+        <div class="row"><span>Visko: plain product demo</span><b>617x</b><i style="--w:80%"></i></div>
+        <div class="row"><span>CodeRabbit: skit about its investor</span><b>23x</b><i style="--w:3%"></i></div>
+        <div class="row"><span>Unity 7: short motion graphic</span><b>5x</b><i style="--w:1%"></i></div>
+        <small>Views divided by the account's followers when I looked.</small>
+      </div>
+      <a class="card" href="https://x.com/byhrshwrdhn/status/2131757037981934006" target="_blank" rel="noopener">
+        <h3>A demo or a skit?</h3>
+        <p>Visko just showed the product working and beat a skit about CodeRabbit's investor. Lemma's skit worked because it was about the customer's problem.</p>
+        <span class="go">Read it on X</span>
+      </a>
+      <a class="card" href="https://x.com/byhrshwrdhn/status/2128895355227885579" target="_blank" rel="noopener">
+        <h3>Reach isn't the same as interest</h3>
+        <p>Vocci got 5x the reach per follower. White Circle got 3x more people to save it.</p>
+        <span class="go">Read it on X</span>
+      </a>
+      <a class="card" href="https://x.com/byhrshwrdhn/status/2130672021067686222" target="_blank" rel="noopener">
+        <h3>The launch that ignored its replies</h3>
+        <p>C5R got 243 replies and answered none of them. That was free reach left behind.</p>
+        <span class="go">Read it on X</span>
+      </a>
+    </section>
+
+    <!-- CAROUSEL -->
+    <section class="work">
+      <h2>The carousel that travelled</h2>
+      <a class="card" href="https://www.instagram.com/byhrshwrdhn/p/DewFv3WE8xx/" target="_blank" rel="noopener">
+        <div class="poster">11 people I'm copying, respectfully.</div>
+        <p>I made a carousel about 11 creators I learn from. Nine of them commented, messaged me or reposted it.</p>
+        <ul class="nums">
+          <li><b>22K</b>views</li>
+          <li><b>94%</b>from people who didn't follow me</li>
+          <li><b>254</b>new followers</li>
+        </ul>
+        <span class="go">See it on Instagram</span>
+      </a>
     </section>
 
     <!-- STORY (edit freely) -->
     <section class="story">
       <h2>My story</h2>
-      <p>Hi, I'm Harshwardhan. 23, ex robotics engineer, batch of '25.</p>
-      <p>In my final year I built a Stewart Platform to help autonomous drones land in diverse environments. It was the coolest project I've made. It's also how I realised I hated ROS and debugging for hours. (This was right before LLMs could vibe-code. Great timing, I know.)</p>
-      <p>I went into B2B sales instead, and realised I loved it. Cold calls, demo bookings, then project management at a niche manufacturing company, working directly with the CEO and clients.</p>
-      <p>Then I ran a category myself at Decathlon while trying to figure out "internet money". I burnt out trying to learn content on the side and went quiet for five months.</p>
-      <p>I'm back on Instagram, growing, learning content, GTM, and X (which I've barely used). Who should I be following?</p>
+      <p>I studied robotics. In my final year I built a Stewart Platform to help autonomous drones land in difficult places. It's the coolest project I've made, and it's how I realised I hated debugging for hours.</p>
+      <p>So I went into B2B sales and loved it. Cold calls, demos, then project management at a niche manufacturing company, working directly with the CEO and clients.</p>
+      <p>Then I led a category at Decathlon, which grew 22% in a year. I burnt out trying to learn content on the side and went quiet for five months.</p>
+      <p>Now I'm back, making things on Instagram and X. I'm looking for growth or creator marketing work with AI companies.</p>
     </section>
 
     <footer>© Harshwardhan Kulkarni</footer>
