@@ -96,6 +96,9 @@ footer { padding:0 0 32px; font-size:15px; }
 #rig figcaption { margin-top:18px; font-size:16px; }
 .split .wrap.jobs { grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(24px,4vw,56px); align-items:start; margin-top:clamp(64px,8vw,110px); }
 .jobs h3 { margin:0; font-size:clamp(21px,1.9vw,26px); line-height:1.25; text-wrap:balance; } .jobs p { margin:10px 0 0; }
+.num { display:block; margin-bottom:14px; font:400 clamp(44px,4.6vw,66px)/1 Anton,Impact,sans-serif; color:var(--blue); }
+.split .wrap.taught { display:block; margin-top:clamp(56px,7vw,96px); } .taught h3 { margin:0 0 22px; font-size:clamp(24px,2.7vw,36px); line-height:1.25; }
+.taught dl { margin:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px clamp(24px,4vw,56px); } .taught dt { font-weight:700; color:var(--blue); } .taught dd { margin:2px 0 0; font-size:clamp(18px,1.6vw,21px); line-height:1.4; }
 .shot { position:relative; min-height:72svh; display:flex; align-items:flex-end; background:#0c0203; overflow:hidden; padding:0 0 clamp(40px,7vh,72px); }
 .shot > img { position:absolute; top:0; right:0; width:64%; height:100%; object-fit:cover; object-position:50% 40%; -webkit-mask-image:linear-gradient(90deg,transparent,#000 38%); mask-image:linear-gradient(90deg,transparent,#000 38%); }
 .shot .wrap { position:relative; } .shot .lead { margin-top:16px; }
@@ -113,7 +116,7 @@ footer { padding:0 0 32px; font-size:15px; }
 .window { width:100%; max-width:1458px; height:58svh; overflow:hidden; }
 .window img { display:block; width:100%; height:auto; will-change:transform; }
 .active .wrap { display:grid; grid-template-columns:1fr 1fr; gap:clamp(32px,7vw,104px); align-items:center; }
-.active .lead { margin-top:0; }
+.active .lead { margin-top:0; } .active .lead + p { margin-top:20px; }
 .close h2 { max-width:15em; } .close .lead { margin-top:26px; }
 
 /* ===== PHONE ===== */
@@ -130,7 +133,7 @@ footer { padding:0 0 32px; font-size:15px; }
   .now { margin:8px 0 16px; }
   .hero .lead { margin-top:14px; }
   .go { margin-top:22px; }
-  .ig,.picks,.graph,.split .wrap,.split.flip .wrap,.active .wrap,.split .wrap.jobs { grid-template-columns:1fr; } .read { grid-template-columns:112px 1fr; gap:20px; }
+  .ig,.picks,.graph,.split .wrap,.split.flip .wrap,.active .wrap,.split .wrap.jobs,.taught dl { grid-template-columns:1fr; } .split .wrap.jobs { gap:44px; } .read { grid-template-columns:112px 1fr; gap:20px; }
   .cover img { max-width:320px; }
   .window { height:40svh; } .window img { width:200%; max-width:none; }
   .shot { min-height:62svh; } .shot > img { width:100%; height:78%; -webkit-mask-image:linear-gradient(0deg,transparent,#000 40%); mask-image:linear-gradient(0deg,transparent,#000 40%); }
@@ -259,9 +262,19 @@ footer { padding:0 0 32px; font-size:15px; }
   </figure>
 </div>
 <div class="wrap jobs">
-  <div><h3>Then I tried B2B sales and loved it.</h3><p>Cold calls and demos, as an intern at a Korean startup.</p></div>
-  <div><h3>Next, a manufacturing plant.</h3><p>As an intern, I managed projects between the CEO, the clients and the workers on the factory floor.</p></div>
-  <div><h3>Then a year at Decathlon.</h3><p>I ran a category on the Decathlon shop floor. It grew 22% in a year.</p></div>
+  <div><b class="num">₹2.1 lakh</b><h3>First, B2B sales. I loved it.</h3><p>New business I helped bring in over three months of cold calls and demos, as an intern at a Korean startup.</p></div>
+  <div><b class="num">7 machines</b><h3>Next, a manufacturing plant.</h3><p>Delivered while I managed projects between the CEO, the clients and the factory floor, as an intern. Each one tests a unit in under 18 seconds.</p></div>
+  <div><b class="num">+22%</b><h3>Then a year at Decathlon.</h3><p>I led a category past ₹66 lakh a year. My favourite work so far. Very hands-on, and it taught me to pick the right people and deal with anyone on the go, customers or teammates.</p></div>
+</div>
+<div class="wrap taught">
+  <h3>What the odd mix taught me</h3>
+  <dl>
+    <div><dt>Robots</dt><dd>Test it, see what breaks, fix it.</dd></div>
+    <div><dt>Sales</dt><dd>A no usually tells you what to fix in the pitch.</dd></div>
+    <div><dt>Factory</dt><dd>A CEO, a client and a worker need the same plan told three ways.</dd></div>
+    <div><dt>Shop floor</dt><dd>Move a product to a better spot and it sells more.</dd></div>
+  </dl>
+  <p class="lead"><b>A good launch needs all four.</b></p>
 </div></section>
 
 <!-- 6. PHOTOS -->
@@ -278,7 +291,7 @@ footer { padding:0 0 32px; font-size:15px; }
 <section class="active"><div class="wrap">
   <h2>I got on stage before I was ready.</h2>
   <div>
-    <p class="lead">It was a bodybuilding show in my last year of college. I had very little notice and I was well out of shape. I did it to stop being scared of what people think.</p>
+    <p class="lead">It was a bodybuilding show in my last year of college. I had very little notice and I was well out of shape (the biggest, fattest guy up there xD). I did it to stop being scared of what people think.</p>
     <p class="then">I've always been active: two-time national-level cyclist in school, plus state-level handball and cricket.</p>
   </div>
 </div></section>
